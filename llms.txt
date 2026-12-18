@@ -1,0 +1,19 @@
+# legaltech-rerank-python-service
+
+> A typed Python service that reranks legal work items for matter intake, signed delivery, and deadline follow-up.
+
+## What this repository proves
+
+User outcome: A route-shaped architecture decision record with a tested legal-work ranking decision.
+Use case: legal search reranking
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url="https://api.infrai.cc/v1"`
+
+Infrai capabilities used: embeddings, ai.rerank
+Runnable entry points: see README.md
+Verification sources: `tests/conftest.py`, `tests/test_legal_search_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
